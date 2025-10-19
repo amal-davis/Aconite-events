@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Packages</title>
+                <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="wedding.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/owl.carousel@2.3.4/dist/assets/owl.carousel.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/owl.carousel@2.3.4/dist/assets/owl.theme.default.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css" />
+</head>
+
+<body>
+    
+
+<nav class="navbar navbar-expand-lg navbar-light py-2">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center gap-2" href="/">
+      <img src="logo.png" alt="Logo" width="80" height="80">
+    </a>
+
+    <!-- Right cluster (mobile): icons + hamburger -->
+    <div class="d-lg-none ms-auto d-flex align-items-center gap-3">
+      <a href="#" class="nav-icon-link" aria-label="Account"><i class="bi bi-person fs-4"></i></a>
+      <a href="cart.html" class="nav-icon-link position-relative" aria-label="Cart"><i class="bi bi-bag fs-4"></i></a>
+      <button class="navbar-toggler border-0 ms-1" type="button"
+              data-bs-toggle="offcanvas" data-bs-target="#mainMenu"
+              aria-controls="mainMenu" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+
+    <!-- Desktop middle nav + icons + CTA -->
+    <div class="collapse navbar-collapse d-none d-lg-flex">
+      <ul class="navbar-nav mx-auto main-nav">
+        <li class="nav-item"><a class="nav-link active" href="/">HOME</a></li>
+        <li class="nav-item"><a class="nav-link" href="about-us.html">ABOUT US</a></li>
+
+        <!-- SERVICES dropdown (desktop hover) -->
+        <li class="nav-item dropdown dropdown-hover">
+          <a class="nav-link dropdown-toggle" href="#" id="servicesMenu"
+             data-bs-toggle="dropdown" aria-expanded="false">SERVICES</a>
+          <ul class="dropdown-menu shadow-sm" aria-labelledby="servicesMenu">
+            <li><a class="dropdown-item" href="wedding-packeages.html">Wedding Packages</a></li>
+            <li><a class="dropdown-item" href="reception.html">Reception Packages</a></li>
+            <li><a class="dropdown-item" href="birthday-packages.html">Birthday Packages</a></li>
+            <li><a class="dropdown-item" href="baptisim.html">Baptism Packages</a></li>
+            <li><a class="dropdown-item" href="photography.html">Photography</a></li>
+            <li><a class="dropdown-item" href="catering.html">Catering Services</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="products.html">PRODUCTS</a></li>
+        <li class="nav-item"><a class="nav-link" href="works.html">WORKS</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">GALLERY</a></li>
+      </ul>
+
+      <!-- Icons (desktop) -->
+      <div class="d-flex align-items-center gap-3 me-3">
+        <a href="#" class="nav-icon-link" aria-label="Account"><i class="bi bi-person fs-5"></i></a>
+        <a href="cart.html" class="nav-icon-link position-relative" aria-label="Cart"><i class="bi bi-bag fs-5"></i></a>
+      </div>
+
+      <!-- Enquire CTA (desktop) -->
+      <a href="contact-us.html" class="btn btn-outline-dark rounded-0 px-4 enquire-btn d-none d-lg-inline-flex">Enquire now</a>
+    </div>
+
+    <!-- Offcanvas (mobile menu) -->
+    <div class="offcanvas offcanvas-end d-lg-none"
+     tabindex="-1"
+     id="mainMenu"
+     aria-labelledby="mainMenuLabel"
+     data-bs-backdrop="static">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="mainMenuLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body d-flex flex-column">
+        <ul class="navbar-nav mb-4">
+          <li class="nav-item"><a class="nav-link py-2" href="/">HOME</a></li>
+          <li class="nav-item"><a class="nav-link py-2" href="about-us.html">ABOUT US</a></li>
+
+<!-- Collapsible Services for mobile -->
+<li class="nav-item">
+  <button id="mobileServicesToggle"
+          class="nav-link py-2 d-flex justify-content-between align-items-center w-100 bg-transparent border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mServices"
+          aria-expanded="false"
+          aria-controls="mServices">
+    SERVICES <i class="bi bi-chevron-down ms-2"></i>
+  </button>
+
+  <div class="collapse ps-3" id="mServices">
+    <ul class="navbar-nav">
+      <li><a class="nav-link py-1" href="wedding-packeages.html">Wedding Packages</a></li>
+      <li><a class="nav-link py-1" href="reception.html">Reception Packages</a></li>
+      <li><a class="nav-link py-1" href="birthday-packages.html">Birthday Packages</a></li>
+      <li><a class="nav-link py-1" href="baptisim.html">Baptism Packages</a></li>
+      <li><a class="nav-link py-1" href="photography.html">Photography</a></li>
+      <li><a class="nav-link py-1" href="catering.html">Catering Services</a></li>
+    </ul>
+  </div>
+</li>
+
+
+          <li class="nav-item"><a class="nav-link py-2" href="products.html">PRODUCTS</a></li>
+          <li class="nav-item"><a class="nav-link py-2" href="works.html">WORKS</a></li>
+          <li class="nav-item"><a class="nav-link py-2" href="gallery.html">GALLERY</a></li>
+        </ul>
+
+        <!-- Enquire CTA (mobile, full width) -->
+        <a href="contact-us.html" class="btn btn-dark w-100 rounded-0">Enquire now</a>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+
+
+
+<!-- About Banner -->
+<section class="hero-about">
+  <!-- If you want to change the image, just swap the URL below -->
+  <div class="hero-bg" style="--hero-img: url('https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=2000&auto=format&fit=crop');"></div>
+
+  <!-- Optional subtle overlay (can tweak opacity in CSS) -->
+  <div class="hero-overlay"></div>
+
+  <!-- Centered content -->
+  <div class="hero-inner container text-center">
+    <h1 class="hero-title">Wedding Packages</h1>
+    <!-- Optional subheading -->
+    <!-- <p class="hero-sub">We craft unforgettable celebrations.</p> -->
+  </div>
+</section>
+
+
+
+
+<section class="py-5 py-lg-6">
+  <div class="container-xxl">
+    <div class="row g-4">
+      <!-- Left rail -->
+     <aside class="col-lg-3 d-none d-lg-block">
+  <div class="rail">
+    <div class="rail-art"></div>
+    <div class="rail-title">WEDDING&nbsp;PACKAGES</div>
+  </div>
+</aside>
+
+
+      <!-- Right content -->
+      <div class="col-lg-9">
+        <header class="mb-4 mb-md-5">
+          <div class="eyebrow">Tailored for every celebration</div>
+          <h1 class="title-xl mb-0">Pick a package — or let us craft one for you</h1>
+        </header>
+
+        <!-- Package 1 -->
+        <article class="pkg-card mb-4 position-relative">
+          <div class="row g-0 align-items-stretch">
+            <div class="col-md-6">
+              <img class="pkg-img"
+                   src="https://images.unsplash.com/photo-1607453993900-31c7f2f2b176?q=80&w=1600"
+                   alt="Flexy Package">
+              <!-- <span class="band-badge">FLEXY</span> -->
+            </div>
+            <div class="col-md-6">
+              <div class="pkg-body h-100 d-flex flex-column">
+                <div class="d-flex align-items-center justify-content-between gap-2">
+                  <h3 class="pkg-name mb-0">Flexy</h3>
+                  <span class="pkg-price">₹ 44,999</span>
+                </div>
+                <div class="pkg-divider"></div>
+                <ul class="pkg-list">
+                  <li>Decor &amp; Welcome Signage</li>
+                  <li>Welcome drinks and Desserts</li>
+                  <li>Up to <strong>500 persons</strong></li>
+                </ul>
+                <div class="mt-auto pt-3">
+                  <a href="#enquire" class="btn pkg-cta">Enquire now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 2 (image right on md+) -->
+        <article class="pkg-card mb-4 position-relative">
+          <div class="row g-0 align-items-stretch flex-md-row-reverse">
+            <div class="col-md-6">
+              <img class="pkg-img"
+                   src="https://images.unsplash.com/photo-1504826260979-242151ee45b7?q=80&w=1600"
+                   alt="Premium Package">
+              <!-- <span class="band-badge">PREMIUM</span> -->
+            </div>
+            <div class="col-md-6">
+              <div class="pkg-body h-100 d-flex flex-column">
+                <div class="d-flex align-items-center justify-content-between gap-2">
+                  <h3 class="pkg-name mb-0">Premium</h3>
+                  <span class="pkg-price">₹ 59,999</span>
+                </div>
+                <div class="pkg-divider"></div>
+                <ul class="pkg-list">
+                  <li>Decor &amp; Welcome Signage</li>
+                  <li>Welcome drink and Desserts</li>
+                  <li>Cold Pyro</li>
+                  <li>Up to <strong>700 persons</strong></li>
+                </ul>
+                <div class="mt-auto pt-3">
+                  <a href="#enquire" class="btn pkg-cta">Enquire now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 3 -->
+        <article class="pkg-card mb-2 position-relative">
+          <div class="row g-0 align-items-stretch">
+            <div class="col-md-6">
+              <img class="pkg-img"
+                   src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1600"
+                   alt="Antique Package">
+              <!-- <span class="band-badge">ANTIQUE</span> -->
+            </div>
+            <div class="col-md-6">
+              <div class="pkg-body h-100 d-flex flex-column">
+                <div class="d-flex align-items-center justify-content-between gap-2">
+                  <h3 class="pkg-name mb-0">Antique</h3>
+                  <span class="pkg-price">₹ 2,99,999</span>
+                </div>
+                <div class="pkg-divider"></div>
+                <ul class="pkg-list">
+                  <li>Decor for Muhurtham &amp; Reception</li>
+                  <li>Cold Pyro &amp; Entrance Decor</li>
+                  <li>Welcome Signage &amp; Reception Host</li>
+                  <li>Catering, Welcome drinks &amp; Desserts</li>
+                  <li>Up to <strong>1500 persons</strong></li>
+                </ul>
+                <div class="mt-auto pt-3">
+                  <a href="#enquire" class="btn pkg-cta">Enquire now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Note / CTA -->
+        <!-- <div class="text-muted small mt-3">
+          Looking for something custom? We’ll tailor a package around your venue, guest count and style.
+          <a href="#enquire" class="link-dark fw-semibold">Talk to a planner →</a>
+        </div> -->
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+
+    <!-- Social icons -->
+    <div class="text-center mb-3">
+      <div class="d-inline-flex gap-2 social-list">
+        <a href="https://www.instagram.com/aconite___events?igsh=MWlsa29xb3RmN3JzYQ==" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="https://www.facebook.com/share/1b8QME8EQN/" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+       <a href="https://wa.me/919037032791" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <i class="bi bi-whatsapp"></i>
+</a>
+
+        <!-- <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="#" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a> -->
+      </div>
+    </div>
+
+    <!-- Logo (center) -->
+    <div class="text-center mb-4">
+      <img src="logo.png" alt="Melodia Event Management" class="img-fluid" style="max-height:72px;">
+    </div>
+
+    <hr class="footer-hr mb-4">
+
+    <!-- 3 columns -->
+    <div class="row gy-4">
+      <!-- Quick Links -->
+      <div class="col-12 col-md-4 footer-col">
+        <div class="footer-title mb-3">Quick Links</div>
+        <ul class="list-unstyled mb-0 d-grid gap-2">
+          <li><a class="footer-link" href="/">Home</a></li>
+          <li><a class="footer-link" href="about-us.html">About</a></li>
+          <li><a class="footer-link" href="works.html">Works</a></li>
+          <li><a class="footer-link" href="gallery.html">Gallery</a></li>
+          <li><a class="footer-link" href="contact-us.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="col-12 col-md-4 footer-col">
+        <div class="footer-title mb-3">Services</div>
+        <ul class="list-unstyled mb-0 d-grid gap-2">
+          <li><a class="footer-link" href="wedding-packeages.html">Weddding Packages</a></li>
+          <li><a class="footer-link" href="reception.html">Reception Packages</a></li>
+          <li><a class="footer-link" href="birthday-packages.html">Birthday Packages</a></li>
+          <li><a class="footer-link" href="baptisim.html">Baptisim Packages</a></li>
+          <li><a class="footer-link" href="photography.html">Photograhy</a></li>
+          <li><a class="footer-link" href="catering.html">Catering Services</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info / Addresses -->
+      <div class="col-12 col-md-4 footer-col">
+        <div class="footer-title mb-3">Contact Info</div>
+        <div class="d-grid gap-3 small">
+          <div class="d-flex">
+            <i class="bi bi-geo-alt me-2 mt-1"></i>
+            <div> Kochi, Kerala 682037</div>
+          </div>
+          <!-- <div class="d-flex">
+            <i class="bi bi-geo-alt me-2 mt-1"></i>
+            <div>Flamon Complex, Main Rd, Kuriachira, Thrissur, Kerala 680006</div>
+          </div>
+          <div class="d-flex">
+            <i class="bi bi-geo-alt me-2 mt-1"></i>
+            <div>Door No: VP 22/152ABC, Vazhakkad Panchayath, Oorkadavu PO, Kozhikode, Kerala 673640</div>
+          </div> -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom contact bar -->
+    <div class="contact-bar mt-4 pt-3">
+      <div class="row g-3 align-items-center">
+        <div class="col-12 col-md">
+          <a href="tel:+918590010011" class="contact-item me-4 d-inline-flex align-items-center gap-2">
+            <i class="bi bi-telephone"></i> +91 9037032791
+          </a>
+        </div>
+        <div class="col-12 col-md text-md-end">
+          <a href="mailto:melodiaeventmanagement@gmail.com" class="contact-item d-inline-flex align-items-center gap-2">
+            <i class="bi bi-envelope"></i> Aconiteevents2341@gmail.com
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+    
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/owl.carousel@2.3.4/dist/owl.carousel.min.js"></script>
+<script>
+  (function () {
+    const offcanvas = document.getElementById('mainMenu');
+    const svcToggle = document.getElementById('mobileServicesToggle');
+    const svcCollapse = document.getElementById('mServices');
+
+    if (!offcanvas || !svcToggle || !svcCollapse) return;
+
+    // Smoothly toggle the SERVICES collapse without letting the offcanvas close
+    svcToggle.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      const inst = bootstrap.Collapse.getOrCreateInstance(svcCollapse, { toggle: false });
+      inst.toggle();
+    });
+
+    // Some themes auto-close offcanvas on any inner click.
+    // Block closing when the click originated from the toggle or inside the SERVICES area.
+    offcanvas.addEventListener('hide.bs.offcanvas', function (e) {
+      // If SERVICES is open or mid-animation and the last interaction was inside it, keep menu open
+      const active = document.activeElement;
+      const interactedInsideServices =
+        active && (active.closest('#mServices') || active.closest('#mobileServicesToggle'));
+      const servicesOpen = svcCollapse.classList.contains('show') ||
+                           svcCollapse.classList.contains('collapsing');
+
+      if (interactedInsideServices || servicesOpen) {
+        e.preventDefault(); // keep the offcanvas open
+      }
+    });
+
+    // Also stop event bubbling from clicks inside the SERVICES block
+    offcanvas.addEventListener('click', function (e) {
+      if (e.target.closest('#mobileServicesToggle') || e.target.closest('#mServices')) {
+        e.stopPropagation();
+      }
+    });
+  })();
+
+</script>
+</body>
+</html>

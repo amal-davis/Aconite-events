@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+                        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="cart.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/owl.carousel@2.3.4/dist/assets/owl.carousel.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/owl.carousel@2.3.4/dist/assets/owl.theme.default.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css" />
+</head>
+<body>
+    
+
+
+<nav class="navbar navbar-expand-lg navbar-light py-2">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center gap-2" href="/">
+      <img src="logo.png" alt="Logo" width="80" height="80">
+    </a>
+
+    <!-- Right cluster (mobile): icons + hamburger -->
+    <div class="d-lg-none ms-auto d-flex align-items-center gap-3">
+      <a href="#" class="nav-icon-link" aria-label="Account"><i class="bi bi-person fs-4"></i></a>
+      <a href="cart.html" class="nav-icon-link position-relative" aria-label="Cart"><i class="bi bi-bag fs-4"></i></a>
+      <button class="navbar-toggler border-0 ms-1" type="button"
+              data-bs-toggle="offcanvas" data-bs-target="#mainMenu"
+              aria-controls="mainMenu" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+
+    <!-- Desktop middle nav + icons + CTA -->
+    <div class="collapse navbar-collapse d-none d-lg-flex">
+      <ul class="navbar-nav mx-auto main-nav">
+        <li class="nav-item"><a class="nav-link active" href="/">HOME</a></li>
+        <li class="nav-item"><a class="nav-link" href="about-us.html">ABOUT US</a></li>
+
+        <!-- SERVICES dropdown (desktop hover) -->
+        <li class="nav-item dropdown dropdown-hover">
+          <a class="nav-link dropdown-toggle" href="#" id="servicesMenu"
+             data-bs-toggle="dropdown" aria-expanded="false">SERVICES</a>
+          <ul class="dropdown-menu shadow-sm" aria-labelledby="servicesMenu">
+            <li><a class="dropdown-item" href="wedding-packeages.html">Wedding Packages</a></li>
+            <li><a class="dropdown-item" href="reception.html">Reception Packages</a></li>
+            <li><a class="dropdown-item" href="birthday-packages.html">Birthday Packages</a></li>
+            <li><a class="dropdown-item" href="baptisim.html">Baptism Packages</a></li>
+            <li><a class="dropdown-item" href="photography.html">Photography</a></li>
+            <li><a class="dropdown-item" href="catering.html">Catering Services</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="products.html">PRODUCTS</a></li>
+        <li class="nav-item"><a class="nav-link" href="works.html">WORKS</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">GALLERY</a></li>
+      </ul>
+
+      <!-- Icons (desktop) -->
+      <div class="d-flex align-items-center gap-3 me-3">
+        <a href="#" class="nav-icon-link" aria-label="Account"><i class="bi bi-person fs-5"></i></a>
+        <a href="cart.html" class="nav-icon-link position-relative" aria-label="Cart"><i class="bi bi-bag fs-5"></i></a>
+      </div>
+
+      <!-- Enquire CTA (desktop) -->
+      <a href="contact-us.html" class="btn btn-outline-dark rounded-0 px-4 enquire-btn d-none d-lg-inline-flex">Enquire now</a>
+    </div>
+
+    <!-- Offcanvas (mobile menu) -->
+    <div class="offcanvas offcanvas-end d-lg-none"
+     tabindex="-1"
+     id="mainMenu"
+     aria-labelledby="mainMenuLabel"
+     data-bs-backdrop="static">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="mainMenuLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body d-flex flex-column">
+        <ul class="navbar-nav mb-4">
+          <li class="nav-item"><a class="nav-link py-2" href="/">HOME</a></li>
+          <li class="nav-item"><a class="nav-link py-2" href="about-us.html">ABOUT US</a></li>
+
+<!-- Collapsible Services for mobile -->
+<li class="nav-item">
+  <button id="mobileServicesToggle"
+          class="nav-link py-2 d-flex justify-content-between align-items-center w-100 bg-transparent border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mServices"
+          aria-expanded="false"
+          aria-controls="mServices">
+    SERVICES <i class="bi bi-chevron-down ms-2"></i>
+  </button>
+
+  <div class="collapse ps-3" id="mServices">
+    <ul class="navbar-nav">
+      <li><a class="nav-link py-1" href="wedding-packeages.html">Wedding Packages</a></li>
+      <li><a class="nav-link py-1" href="reception.html">Reception Packages</a></li>
+      <li><a class="nav-link py-1" href="birthday-packages.html">Birthday Packages</a></li>
+      <li><a class="nav-link py-1" href="baptisim.html">Baptism Packages</a></li>
+      <li><a class="nav-link py-1" href="photography.html">Photography</a></li>
+      <li><a class="nav-link py-1" href="catering.html">Catering Services</a></li>
+    </ul>
+  </div>
+</li>
+
+
+          <li class="nav-item"><a class="nav-link py-2" href="products.html">PRODUCTS</a></li>
+          <li class="nav-item"><a class="nav-link py-2" href="works.html">WORKS</a></li>
+          <li class="nav-item"><a class="nav-link py-2" href="gallery.html">GALLERY</a></li>
+        </ul>
+
+        <!-- Enquire CTA (mobile, full width) -->
+        <a href="contact-us.html" class="btn btn-dark w-100 rounded-0">Enquire now</a>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+
+<div class="container py-4 py-md-5">
+  <div class="d-flex align-items-center justify-content-between mb-4 page-head p-3">
+    <h3 class="mb-0">Your Cart</h3>
+    <a href="#" class="link-light text-decoration-none small">Continue shopping</a>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-12 col-lg-8">
+      <div class="table-responsive">
+        <table class="cart-table w-100" id="cartTable">
+          <thead>
+            <tr>
+              <th class="rounded-start">Product</th>
+              <th>Quantity</th>
+              <th>Days&nbsp;Hire</th>
+              <th>Price</th>
+              <th>Subtotal</th>
+              <th class="text-end rounded-end">Remove</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Row 1 -->
+            <tr data-price="0.70" data-days="1">
+              <td class="product" data-label="Product">
+                <div class="cart-item">
+                  <div class="ci-thumb">
+                    <img src="https://images.unsplash.com/photo-1600172454284-c8b0d9f4b2d6?q=80&w=600&auto=format&fit=crop" alt="">
+                  </div>
+                  <div>
+                    <div class="ci-title">Aqua Blue Organza Sash</div>
+                    <div class="ci-meta">$0.70 / piece</div>
+                  </div>
+                </div>
+              </td>
+              <td data-label="Quantity">
+                <div class="qty">
+                  <button class="btn btn-sm btn-dec" type="button">−</button>
+                  <input type="number" class="qty-input" value="1" min="1">
+                  <button class="btn btn-sm btn-inc" type="button">+</button>
+                </div>
+              </td>
+              <td data-label="Days">
+                <input type="number" class="form-control form-control-sm days-input" value="1" min="1" style="width:80px;">
+              </td>
+              <td data-label="Price">
+                <strong class="price">$0.70</strong>
+              </td>
+              <td data-label="Subtotal">
+                <strong class="row-subtotal">$0.70</strong>
+              </td>
+              <td class="text-end" data-label="Remove">
+                <button class="btn btn-remove btn-sm" aria-label="Remove">&times;</button>
+              </td>
+            </tr>
+
+            <!-- Row 2 -->
+            <tr data-price="40" data-days="1">
+              <td class="product" data-label="Product">
+                <div class="cart-item">
+                  <div class="ci-thumb">
+                    <img src="https://images.unsplash.com/photo-1473447198198-43e781741eb1?q=80&w=600&auto=format&fit=crop" alt="">
+                  </div>
+                  <div>
+                    <div class="ci-title">Artificial Flower Arrangement</div>
+                    <div class="ci-meta">$40.00 / set</div>
+                  </div>
+                </div>
+              </td>
+              <td data-label="Quantity">
+                <div class="qty">
+                  <button class="btn btn-sm btn-dec" type="button">−</button>
+                  <input type="number" class="qty-input" value="1" min="1">
+                  <button class="btn btn-sm btn-inc" type="button">+</button>
+                </div>
+              </td>
+              <td data-label="Days">
+                <input type="number" class="form-control form-control-sm days-input" value="1" min="1" style="width:80px;">
+              </td>
+              <td data-label="Price">
+                <strong class="price">$40.00</strong>
+              </td>
+              <td data-label="Subtotal">
+                <strong class="row-subtotal">$40.00</strong>
+              </td>
+              <td class="text-end" data-label="Remove">
+                <button class="btn btn-remove btn-sm" aria-label="Remove">&times;</button>
+              </td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="col-12 col-lg-4">
+      <div class="totals">
+        <h5 class="mb-3">Order Summary</h5>
+        <div class="d-flex justify-content-between mb-2">
+          <span class="text-muted">Subtotal</span>
+          <strong id="sumSubtotal">$0.00</strong>
+        </div>
+        <div class="d-flex justify-content-between mb-2">
+          <span class="text-muted">Tax (10%)</span>
+          <strong id="sumTax">$0.00</strong>
+        </div>
+        <hr>
+        <div class="d-flex justify-content-between fs-5 mb-3">
+          <span>Total</span>
+          <strong id="sumTotal">$0.00</strong>
+        </div>
+
+        <div class="d-grid gap-2">
+          <a href="#" class="btn btn-peach">Checkout</a>
+          <a href="#" class="btn btn-outline-secondary">Continue Shopping</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+                    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/owl.carousel@2.3.4/dist/owl.carousel.min.js"></script>
+<script>
+
+(function () {
+    const offcanvas = document.getElementById('mainMenu');
+    const svcToggle = document.getElementById('mobileServicesToggle');
+    const svcCollapse = document.getElementById('mServices');
+
+    if (!offcanvas || !svcToggle || !svcCollapse) return;
+
+    // Smoothly toggle the SERVICES collapse without letting the offcanvas close
+    svcToggle.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      const inst = bootstrap.Collapse.getOrCreateInstance(svcCollapse, { toggle: false });
+      inst.toggle();
+    });
+
+    // Some themes auto-close offcanvas on any inner click.
+    // Block closing when the click originated from the toggle or inside the SERVICES area.
+    offcanvas.addEventListener('hide.bs.offcanvas', function (e) {
+      // If SERVICES is open or mid-animation and the last interaction was inside it, keep menu open
+      const active = document.activeElement;
+      const interactedInsideServices =
+        active && (active.closest('#mServices') || active.closest('#mobileServicesToggle'));
+      const servicesOpen = svcCollapse.classList.contains('show') ||
+                           svcCollapse.classList.contains('collapsing');
+
+      if (interactedInsideServices || servicesOpen) {
+        e.preventDefault(); // keep the offcanvas open
+      }
+    });
+
+    // Also stop event bubbling from clicks inside the SERVICES block
+    offcanvas.addEventListener('click', function (e) {
+      if (e.target.closest('#mobileServicesToggle') || e.target.closest('#mServices')) {
+        e.stopPropagation();
+      }
+    });
+  })();
+
+
+
+  // --- Utilities
+  const TAX_RATE = 0.10;               // change if needed
+  const money = n => '$' + (Math.round(n * 100) / 100).toFixed(2);
+
+  function rowSubtotal(tr){
+    const price = parseFloat(tr.dataset.price || 0);
+    const qty   = parseInt(tr.querySelector('.qty-input').value || 0, 10);
+    const daysI = tr.querySelector('.days-input');
+    const days  = daysI ? parseInt(daysI.value || 1, 10) : 1;
+    return price * qty * days;
+  }
+
+  function recomputeRow(tr){
+    const sub = rowSubtotal(tr);
+    tr.querySelector('.row-subtotal').textContent = money(sub);
+  }
+
+  function recomputeTotals(){
+    const rows = [...document.querySelectorAll('#cartTable tbody tr')];
+    const subtotal = rows.reduce((s,tr)=> s + rowSubtotal(tr), 0);
+    const tax = subtotal * TAX_RATE;
+    const total = subtotal + tax;
+    document.getElementById('sumSubtotal').textContent = money(subtotal);
+    document.getElementById('sumTax').textContent = money(tax);
+    document.getElementById('sumTotal').textContent = money(total);
+  }
+
+  // --- Event bindings
+  document.addEventListener('click', e=>{
+    if(e.target.matches('.btn-inc, .btn-inc *')){
+      const input = e.target.closest('td').querySelector('.qty-input');
+      input.value = (parseInt(input.value||1,10) + 1);
+      const tr = e.target.closest('tr'); recomputeRow(tr); recomputeTotals();
+    }
+    if(e.target.matches('.btn-dec, .btn-dec *')){
+      const input = e.target.closest('td').querySelector('.qty-input');
+      input.value = Math.max(1, parseInt(input.value||1,10) - 1);
+      const tr = e.target.closest('tr'); recomputeRow(tr); recomputeTotals();
+    }
+    if(e.target.matches('.btn-remove')){
+      const tr = e.target.closest('tr');
+      tr.parentNode.removeChild(tr);
+      recomputeTotals();
+    }
+  });
+
+  document.addEventListener('input', e=>{
+    if(e.target.matches('.qty-input, .days-input')){
+      if(parseInt(e.target.value||1,10) < 1) e.target.value = 1;
+      const tr = e.target.closest('tr');
+      recomputeRow(tr); recomputeTotals();
+    }
+  });
+
+  // initial compute
+  document.querySelectorAll('#cartTable tbody tr').forEach(recomputeRow);
+  recomputeTotals();
+</script>
+</body>
+</html>

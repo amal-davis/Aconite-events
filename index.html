@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aconite</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/owl.carousel@2.3.4/dist/assets/owl.carousel.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/owl.carousel@2.3.4/dist/assets/owl.theme.default.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css" />
+
+
+</head>
+<body>
+    
+
+<nav class="navbar navbar-expand-lg navbar-light py-2">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center gap-2" href="/">
+      <img src="logo.png" alt="Logo" width="80" height="80">
+    </a>
+
+    <!-- Right cluster (mobile): icons + hamburger -->
+    <div class="d-lg-none ms-auto d-flex align-items-center gap-3">
+      <a href="#" class="nav-icon-link" aria-label="Account"><i class="bi bi-person fs-4"></i></a>
+      <a href="cart.html" class="nav-icon-link position-relative" aria-label="Cart"><i class="bi bi-bag fs-4"></i></a>
+      <button class="navbar-toggler border-0 ms-1" type="button"
+              data-bs-toggle="offcanvas" data-bs-target="#mainMenu"
+              aria-controls="mainMenu" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+
+    <!-- Desktop middle nav + icons + CTA -->
+    <div class="collapse navbar-collapse d-none d-lg-flex">
+      <ul class="navbar-nav mx-auto main-nav">
+        <li class="nav-item"><a class="nav-link active" href="/">HOME</a></li>
+        <li class="nav-item"><a class="nav-link" href="about-us.html">ABOUT US</a></li>
+
+        <!-- SERVICES dropdown (desktop hover) -->
+        <li class="nav-item dropdown dropdown-hover">
+          <a class="nav-link dropdown-toggle" href="#" id="servicesMenu"
+             data-bs-toggle="dropdown" aria-expanded="false">SERVICES</a>
+          <ul class="dropdown-menu shadow-sm" aria-labelledby="servicesMenu">
+            <li><a class="dropdown-item" href="wedding-packeages.html">Wedding Packages</a></li>
+            <li><a class="dropdown-item" href="reception.html">Reception Packages</a></li>
+            <li><a class="dropdown-item" href="birthday-packages.html">Birthday Packages</a></li>
+            <li><a class="dropdown-item" href="baptisim.html">Baptism Packages</a></li>
+            <li><a class="dropdown-item" href="photography.html">Photography</a></li>
+            <li><a class="dropdown-item" href="catering.html">Catering Services</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="products.html">PRODUCTS</a></li>
+        <li class="nav-item"><a class="nav-link" href="works.html">WORKS</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">GALLERY</a></li>
+      </ul>
+
+      <!-- Icons (desktop) -->
+      <div class="d-flex align-items-center gap-3 me-3">
+        <a href="#" class="nav-icon-link" aria-label="Account"><i class="bi bi-person fs-5"></i></a>
+        <a href="cart.html" class="nav-icon-link position-relative" aria-label="Cart"><i class="bi bi-bag fs-5"></i></a>
+      </div>
+
+      <!-- Enquire CTA (desktop) -->
+      <a href="contact-us.html" class="btn btn-outline-dark rounded-0 px-4 enquire-btn d-none d-lg-inline-flex">Enquire now</a>
+    </div>
+
+    <!-- Offcanvas (mobile menu) -->
+    <div class="offcanvas offcanvas-end d-lg-none"
+     tabindex="-1"
+     id="mainMenu"
+     aria-labelledby="mainMenuLabel"
+     data-bs-backdrop="static">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="mainMenuLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body d-flex flex-column">
+        <ul class="navbar-nav mb-4">
+          <li class="nav-item"><a class="nav-link py-2" href="/">HOME</a></li>
+          <li class="nav-item"><a class="nav-link py-2" href="about-us.html">ABOUT US</a></li>
+
+<!-- Collapsible Services for mobile -->
+<li class="nav-item">
+  <button id="mobileServicesToggle"
+          class="nav-link py-2 d-flex justify-content-between align-items-center w-100 bg-transparent border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mServices"
+          aria-expanded="false"
+          aria-controls="mServices">
+    SERVICES <i class="bi bi-chevron-down ms-2"></i>
+  </button>
+
+  <div class="collapse ps-3" id="mServices">
+    <ul class="navbar-nav">
+      <li><a class="nav-link py-1" href="wedding-packeages.html">Wedding Packages</a></li>
+      <li><a class="nav-link py-1" href="reception.html">Reception Packages</a></li>
+      <li><a class="nav-link py-1" href="birthday-packages.html">Birthday Packages</a></li>
+      <li><a class="nav-link py-1" href="baptisim.html">Baptism Packages</a></li>
+      <li><a class="nav-link py-1" href="photography.html">Photography</a></li>
+      <li><a class="nav-link py-1" href="catering.html">Catering Services</a></li>
+    </ul>
+  </div>
+</li>
+
+
+          <li class="nav-item"><a class="nav-link py-2" href="products.html">PRODUCTS</a></li>
+          <li class="nav-item"><a class="nav-link py-2" href="works.html">WORKS</a></li>
+          <li class="nav-item"><a class="nav-link py-2" href="gallery.html">GALLERY</a></li>
+        </ul>
+
+        <!-- Enquire CTA (mobile, full width) -->
+        <a href="contact-us.html" class="btn btn-dark w-100 rounded-0">Enquire now</a>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+
+
+
+<section class="hero-carousel">
+  <div class="owl-carousel hero-owl">
+
+    <!-- Slide 1 -->
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1525026198548-4baa812f1183?q=80&w=1600');">
+      <div class="container">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">KERALA'S #1 EXCLUSIVE EVENT COMPANY</div>
+          <h1 class="hero-title">
+            Partner with Melodia <br>
+            Event Management in <br>
+            Kerala
+          </h1>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn hero-btn">Contact Us</a>
+
+            <div class="hero-social">
+              <div class="faces">
+                <img src="https://i.pravatar.cc/60?img=11" alt="">
+                <img src="https://i.pravatar.cc/60?img=12" alt="">
+                <img src="https://i.pravatar.cc/60?img=13" alt="">
+              </div>
+              <div class="rating">
+                <span class="stars">★ ★ ★ ★ ★</span>
+                <span class="muted ms-2">4.8/5 Rating</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1532712938310-34cb3982ef74?q=80&w=1600');">
+      <div class="container">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">BESPOKE WEDDINGS</div>
+          <h1 class="hero-title">Make your day unforgettable</h1>
+          <div class="hero-actions">
+            <a href="#contact" class="btn hero-btn">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=1600');">
+      <div class="container">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">CORPORATE EVENTS</div>
+          <h1 class="hero-title">World-class production & planning</h1>
+          <div class="hero-actions">
+            <a href="#contact" class="btn hero-btn">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4 align-items-end justify-content-center img-arch-row">
+
+      <!-- Left cluster -->
+      <div class="col-10 col-md-4 col-lg-3 order-2 order-md-1">
+        <div class="cluster">
+          <figure class="card-img big">
+            <img src="main-image2.jpg" alt="">
+          </figure>
+          <figure class="card-img small left-overlap">
+            <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?q=80&w=1200" alt="">
+          </figure>
+        </div>
+      </div>
+
+      <!-- Center arched image -->
+      <div class="col-12 col-md-8 col-lg-6 order-1 order-md-2 d-flex justify-content-center">
+        <figure class="arch-mask">
+          <img src="main-image.webp" alt="">
+        </figure>
+      </div>
+
+      <!-- Right cluster -->
+      <div class="col-10 col-md-4 col-lg-3 order-3">
+        <div class="cluster">
+          <figure class="card-img big">
+            <img src="main-image4.jpg" alt="">
+          </figure>
+          <figure class="card-img small right-overlap">
+            <img src="main-image-5.jpg" alt="">
+          </figure>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="statement py-5 py-lg-6">
+  <div class="container text-center">
+
+    <!-- Eyebrow -->
+    <div class="eyebrow text-uppercase mb-3">Let’s Celebrate</div>
+
+    <!-- Main headline (multi-line) -->
+    <h2 class="display-title mx-auto">
+      ONE DAY. EVERY<br class="d-none d-md-block"> 
+      DETAIL.<br class="d-none d-md-block">
+      FOREVER YOURS.
+    </h2>
+
+    <!-- Subcopy -->
+    <p class="lead-copy mx-auto mt-4 mb-5">
+      Honoring love and legacy through thoughtful design. Your celebration
+      deserves nothing less.
+    </p>
+
+    <!-- CTA -->
+    <a href="#enquire" class="btn btn-enquire px-4 py-3">Enquire now</a>
+
+  </div>
+</section>
+<section class="services py-5">
+  <div class="container">
+
+    <!-- Section heading -->
+    <div class="mb-4">
+      <div class="accent mb-2"></div>
+      <h2 class="display-6 fw-normal mb-0">Our Services</h2>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-6 col-md-6 col-xl-4">
+        <a class="svc-card is-mint" href="/services/wedding-planning" aria-label="Wedding Planning">
+          <img src="wedding-packages.jpg"
+               alt="Wedding Planning" class="svc-img img-fluid">
+          <div class="svc-title">Wedding Packages</div>
+
+          <!-- Overlay content -->
+          <div class="svc-overlay">
+            <h3 class="svc-head">Wedding Packages</h3>
+            <ul class="svc-points">
+              <li>Wedding Styling</li>
+              <li>Destination Wedding</li>
+              <li>Beach Wedding</li>
+              <li>Indian Wedding</li>
+              <li>Fiji Indian Wedding</li>
+              <li>Pakistani Wedding</li>
+            </ul>
+          </div>
+        </a>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-6 col-md-6 col-xl-4">
+        <a class="svc-card is-rose" href="/services/event-decor" aria-label="Event Decor">
+          <img src="reception-images.webp"
+               alt="Event Decor" class="svc-img img-fluid">
+          <div class="svc-title">Reception Packages</div>
+
+          <div class="svc-overlay">
+            <h3 class="svc-head">Reception Packages</h3>
+            <ul class="svc-points">
+              <li>Concept & moodboard</li>
+              <li>Floral & tablescapes</li>
+              <li>Lighting & ambience</li>
+              <li>Custom installations</li>
+            </ul>
+          </div>
+        </a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-6 col-md-6 col-xl-4">
+        <a class="svc-card is-gold" href="/services/wedding-decorations" aria-label="Wedding Decorations">
+          <img src="birthday-image.jpeg"
+               alt="Wedding Decorations" class="svc-img">
+          <div class="svc-title">Birthday Packages</div>
+
+          <div class="svc-overlay">
+            <h3 class="svc-head">Birthday Packages</h3>
+            <ul class="svc-points">
+              <li>Mandaps & arches</li>
+              <li>Stage design</li>
+              <li>Outdoor setups</li>
+              <li>Venue theming</li>
+            </ul>
+          </div>
+        </a>
+      </div>
+
+
+      <!-- Card 4 -->
+<div class="col-6 col-md-6 col-xl-4">
+  <a class="svc-card is-lavender" href="/services/styling" aria-label="Styling">
+    <img src="baptisim-packages.jpeg"
+         alt="Styling" class="svc-img">
+    <div class="svc-title">Baptisim Packages</div>
+
+    <div class="svc-overlay">
+      <h3 class="svc-head">Baptisim Packages</h3>
+      <ul class="svc-points">
+        <li>Look & feel direction</li>
+        <li>Palette & textures</li>
+        <li>Tablescape curation</li>
+        <li>Floral harmony</li>
+      </ul>
+    </div>
+  </a>
+</div>
+
+<!-- Card 5 -->
+<div class="col-6 col-md-6 col-xl-4">
+  <a class="svc-card is-navy" href="/services/planning" aria-label="Planning">
+    <img src="wedding-photography.jpg"
+         alt="Planning" class="svc-img">
+    <div class="svc-title">Photography</div>
+
+    <div class="svc-overlay">
+      <h3 class="svc-head">Photography</h3>
+      <ul class="svc-points">
+        <li>Timeline & logistics</li>
+        <li>Vendor management</li>
+        <li>Budget tracking</li>
+        <li>On-day coordination</li>
+      </ul>
+    </div>
+  </a>
+</div>
+
+<!-- Card 6 -->
+<div class="col-6 col-md-6 col-xl-4">
+  <a class="svc-card is-emerald" href="/services/florals" aria-label="Florals">
+    <img src="catering.jpg"
+         alt="Florals" class="svc-img">
+    <div class="svc-title">Catering</div>
+
+    <div class="svc-overlay">
+      <h3 class="svc-head">Catering</h3>
+      <ul class="svc-points">
+        <li>Bouquets & boutonnieres</li>
+        <li>Arches & backdrops</li>
+        <li>Centerpieces</li>
+        <li>Installation art</li>
+      </ul>
+    </div>
+  </a>
+</div>
+
+
+    </div>
+  </div>
+</section>
+
+
+<section class="py-5">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between mb-4">
+      <h2 class="mb-0 fw-semibold">Products</h2>
+    </div>
+
+    <div class="row g-4">
+      <!-- Card -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="product-card h-100">
+          <div class="product-media">
+            <img src="Lycra-CC-with-Apple-green-sash-600x402.webp" alt="Aqua Blue Organza Sash">
+          </div>
+
+          <div class="product-body">
+            <h3 class="product-title">Aqua Blue Organza Sash</h3>
+            <p class="product-price mb-0">$0.70 / <span class="text-muted">500 Piece</span></p>
+          </div>
+
+          <div class="product-actions">
+            <a href="#" class="btn btn-outline-peach w-50">VIEW DETAILS</a>
+            <a href="#" class="btn btn-peach w-50">ADD TO HIRE</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Card -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="product-card h-100">
+          <div class="product-media">
+            <img src="Artificial-flower-arrangement-with-clear-cylinder-vase-600x402.webp" alt="Aqua Blue Sash">
+          </div>
+
+          <div class="product-body">
+            <h3 class="product-title">Aqua Blue Sash</h3>
+            <p class="product-price mb-0">$0.60 / <span class="text-muted">500 Piece</span></p>
+          </div>
+
+          <div class="product-actions">
+            <a href="#" class="btn btn-outline-peach w-50">VIEW DETAILS</a>
+            <a href="#" class="btn btn-peach w-50">ADD TO HIRE</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Card -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="product-card h-100">
+          <div class="product-media">
+            <img src="Crystal-clear-9-arms-candelabra-600x402.webp" alt="Artificial Flower Arrangement with Vase">
+          </div>
+
+          <div class="product-body">
+            <h3 class="product-title">Artificial Flower Arrangement With a Clear Cylinder Vase</h3>
+            <p class="product-price mb-0">$40 / <span class="text-muted">500 Piece</span></p>
+          </div>
+
+          <div class="product-actions">
+            <a href="#" class="btn btn-outline-peach w-50">VIEW DETAILS</a>
+            <a href="#" class="btn btn-peach w-50">ADD TO HIRE</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== Testimonials ===== -->
+<section class="py-5 py-lg-6 testimonial-section">
+  <div class="container">
+    <h2 class="display-5 text-center mb-4 mb-lg-5 testim-heading">TESTIMONIALS</h2>
+
+    <!-- Owl Carousel wrapper -->
+    <div class="owl-carousel testimonial-owl">
+
+      <!-- Slide 1 -->
+      <div class="testim-slide">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-lg-6">
+            <div class="testim-photo ratio ratio-4x3">
+              <img src="testimonial-1.jpg"
+                   class="w-100 h-100 object-cover img-fluid" alt="Seerat & Tarun wedding">
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="testim-copy">
+              <div class="testim-quote-mark">“</div>
+              <p class="testim-text">
+                The styling fit the brief. Jackson ensured he did not reuse previous
+                designs but rather worked with us to meticulously craft something
+                unique and personal for our day.
+              </p>
+              <div class="testim-author">Seerat &amp; Tarun</div>
+
+              <a href="#all-testimonials" class="btn btn-outline-dark mt-3 mt-lg-4">
+                View All Testimonials
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="testim-slide">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-lg-6">
+            <div class="testim-photo ratio ratio-4x3">
+              <img src="testi-2.webp"
+                   class="w-100 h-100 object-cover img-fluid" alt="Anya & Ronit reception">
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="testim-copy">
+              <div class="testim-quote-mark">“</div>
+              <p class="testim-text">
+                We loved how calm and organised the team was. Every detail was
+                thoughtful, and our families still talk about how beautiful it looked.
+              </p>
+              <div class="testim-author">Anya &amp; Ronit</div>
+              <a href="#all-testimonials" class="btn btn-outline-dark mt-3 mt-lg-4">
+                View All Testimonials
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="testim-slide">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-lg-6">
+            <div class="testim-photo ratio ratio-4x3">
+              <img src="testi-3.png"
+                   class="w-100 h-100 object-cover img-fluid" alt="Maya & Aarav ceremony">
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="testim-copy">
+              <div class="testim-quote-mark">“</div>
+              <p class="testim-text">
+                From concept to execution, everything felt effortless. They captured
+                our story and translated it into a stunning celebration.
+              </p>
+              <div class="testim-author">Maya &amp; Aarav</div>
+              <a href="#all-testimonials" class="btn btn-outline-dark mt-3 mt-lg-4">
+                View All Testimonials
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div> <!-- /testimonial-owl -->
+  </div>
+</section>
+
+
+<!-- ===== BLOGS ===== -->
+<section class="blogs py-6 py-lg-8">
+  <div class="container-xxl">
+
+    <!-- Heading row -->
+    <div class="d-flex align-items-center justify-content-between mb-4 mb-lg-5">
+      <h2 class="display-5 fw-normal m-0 blogs-title">BLOGS</h2>
+
+      <!-- <a href="/blogs" class="btn btn-outline-dark px-4 blogs-viewall">
+        View All
+      </a> -->
+    </div>
+
+    <!-- Cards -->
+    <div class="row g-5">
+      <!-- Card 1 -->
+      <div class="col-12 col-lg-4">
+        <article class="blog-card h-100">
+          <a href="/blog/wedding-roles" class="text-decoration-none text-reset d-block position-relative">
+            <div class="ratio ratio-16x9 blog-thumb overflow-hidden rounded-2">
+              <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?q=80&w=1600&auto=format&fit=crop"
+                   class="w-100 h-100 object-fit-cover" alt="Wedding roles and responsibilities">
+            </div>
+            <div class="pt-3">
+              <div class="text-muted small mb-2">October 10, 2025</div>
+              <h3 class="h4 lh-sm fw-normal blog-card-title">
+                Wedding Party Roles and Responsibilities: Who Does What at Your Big Day
+              </h3>
+              <span class="stretched-link" aria-hidden="true"></span>
+            </div>
+          </a>
+        </article>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-lg-4">
+        <article class="blog-card h-100">
+          <a href="/blog/draping-elegance" class="text-decoration-none text-reset d-block position-relative">
+            <div class="ratio ratio-16x9 blog-thumb overflow-hidden rounded-2">
+              <img src="blog-1.jpg"
+                   class="w-100 h-100 object-fit-cover" alt="Wedding draping ideas">
+            </div>
+            <div class="pt-3">
+              <div class="text-muted small mb-2">September 23, 2025</div>
+              <h3 class="h4 lh-sm fw-normal blog-card-title">
+                Wedding Draping: Transform Your Special Day with Elegant Fabric Artistry
+              </h3>
+              <span class="stretched-link" aria-hidden="true"></span>
+            </div>
+          </a>
+        </article>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-lg-4">
+        <article class="blog-card h-100">
+          <a href="/blog/trends-this-season" class="text-decoration-none text-reset d-block position-relative">
+            <div class="ratio ratio-16x9 blog-thumb overflow-hidden rounded-2">
+              <img src="blog-2.jpg"
+                   class="w-100 h-100 object-fit-cover" alt="Wedding trends">
+            </div>
+            <div class="pt-3">
+              <div class="text-muted small mb-2">September 10, 2025</div>
+              <h3 class="h4 lh-sm fw-normal blog-card-title">
+                Wedding Trends Defining the Season: What’s Hot, Fresh & Absolutely Fabulous
+              </h3>
+              <span class="stretched-link" aria-hidden="true"></span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- ===== GALLERY ===== -->
+<section class="py-5">
+  <div class="container-xxl">
+    <div class="d-flex align-items-center justify-content-between mb-3">
+      <h2 class="h3 m-0">Gallery</h2>
+
+      <!-- external arrows (optional) -->
+      <div class="d-none d-sm-flex gap-2">
+        <button class="btn btn-outline-dark btn-sm gal-prev" aria-label="Previous">
+          <i class="bi bi-chevron-left"></i>
+        </button>
+        <button class="btn btn-outline-dark btn-sm gal-next" aria-label="Next">
+          <i class="bi bi-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="owl-carousel gallery-owl">
+      <!-- item -->
+      <div class="gal-item">
+        <a href="main-image.webp"
+           data-fancybox="wedding-gallery"
+           data-caption="Stage styling">
+          <div class="ratio ratio-4x3 gal-thumb rounded-3 overflow-hidden">
+            <img src="main-image.webp"
+                 alt="Stage styling" class="w-100 h-100 object-fit-cover">
+            <span class="zoom-badge" aria-hidden="true"></span>
+          </div>
+        </a>
+      </div>
+
+      <!-- duplicate this block for more items -->
+      <div class="gal-item">
+        <a href="main-image2.jpg"
+           data-fancybox="wedding-gallery"
+           data-caption="Couple rituals">
+          <div class="ratio ratio-4x3 gal-thumb rounded-3 overflow-hidden">
+            <img src="main-image2.jpg"
+                 class="w-100 h-100 object-fit-cover" alt="Couple rituals">
+            <span class="zoom-badge" aria-hidden="true"></span>
+          </div>
+        </a>
+      </div>
+
+      <div class="gal-item">
+        <a href="main-image3.jpg"
+           data-fancybox="wedding-gallery"
+           data-caption="Outdoor setup">
+          <div class="ratio ratio-4x3 gal-thumb rounded-3 overflow-hidden">
+            <img src="main-image3.jpg"
+                 class="w-100 h-100 object-fit-cover" alt="Outdoor setup">
+            <span class="zoom-badge" aria-hidden="true"></span>
+          </div>
+        </a>
+      </div>
+
+      <div class="gal-item">
+        <a href="main-image4.jpg"
+           data-fancybox="wedding-gallery"
+           data-caption="Detail close-up">
+          <div class="ratio ratio-4x3 gal-thumb rounded-3 overflow-hidden">
+            <img src="main-image4.jpg"
+                 class="w-100 h-100 object-fit-cover" alt="Detail close-up">
+            <span class="zoom-badge" aria-hidden="true"></span>
+          </div>
+        </a>
+      </div>
+
+      <!-- add as many as you like… -->
+    </div>
+  </div>
+</section>
+<!-- Contact Section -->
+<section class="contact-wrap py-5 py-lg-6">
+  <div class="container-xxl">
+    <div class="row g-5 align-items-stretch">
+      <!-- Left image -->
+      <div class="col-lg-5">
+       
+          <img
+            src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1400&auto=format&fit=crop"
+            class="w-100 h-100 object-fit-cover img-fluid"
+            alt="Floral table scene">
+        
+      </div>
+
+      <!-- Right form -->
+      <div class="col-lg-7">
+        <header class="mb-4 mb-md-5">
+          <div class="eyebrow">Let’s talk</div>
+          <h2 class="display-6 fw-normal contact-title mb-0">
+            GET IN TOUCH<br class="d-none d-md-block"> TODAY!
+          </h2>
+        </header>
+
+        <form class="contact-form">
+          <div class="row g-4">
+            <!-- Row 1 -->
+            <div class="col-md-6">
+              <label class="line-label">Name*</label>
+              <input type="text" class="form-control line-input" required>
+            </div>
+            <div class="col-md-6">
+              <label class="line-label">Email*</label>
+              <input type="email" class="form-control line-input" required>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="col-md-6">
+              <label class="line-label">Mobile*</label>
+              <input type="tel" class="form-control line-input" required>
+            </div>
+            <div class="col-md-6">
+              <label class="line-label">Type of Event</label>
+              <select class="form-select line-input">
+                <option selected disabled>Choose…</option>
+                <option>Wedding</option>
+                <option>Engagement</option>
+                <option>Corporate</option>
+                <option>Birthday</option>
+              </select>
+            </div>
+
+            <!-- Row 3 -->
+            <div class="col-md-6">
+              <label class="line-label">Number of Guests*</label>
+              <input type="number" min="1" class="form-control line-input" required>
+            </div>
+            <div class="col-md-6">
+              <label class="line-label">Estimated Budget</label>
+              <select class="form-select line-input">
+                <option selected disabled>Choose…</option>
+                <option>Below $5,000</option>
+                <option>$5,000 – $10,000</option>
+                <option>$10,000 – $25,000</option>
+                <option>$25,000+</option>
+              </select>
+            </div>
+
+            <!-- Row 4 -->
+            <div class="col-md-6">
+              <label class="line-label">Event Date*</label>
+              <input type="date" class="form-control line-input" required>
+            </div>
+            <div class="col-md-6">
+              <label class="line-label">Event Location*</label>
+              <input type="text" class="form-control line-input" required>
+            </div>
+
+            <!-- Row 5 -->
+            <div class="col-12">
+              <label class="line-label">Tell us About Your Event</label>
+              <textarea rows="4" class="form-control line-input"></textarea>
+            </div>
+
+            <!-- Submit -->
+            <div class="col-12 pt-2">
+              <button type="submit" class="btn btn-outline-dark px-5 py-3 rounded-3 w-auto">
+                Submit
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="container footer-inner">
+
+    <!-- Social icons -->
+    <div class="text-center mb-3">
+      <div class="d-inline-flex gap-2 social-list">
+        <a href="https://www.instagram.com/aconite___events?igsh=MWlsa29xb3RmN3JzYQ==" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="https://www.facebook.com/share/1b8QME8EQN/" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+       <a href="https://wa.me/919037032791" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <i class="bi bi-whatsapp"></i>
+</a>
+
+        <!-- <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="#" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a> -->
+      </div>
+    </div>
+
+    <!-- Logo (center) -->
+    <div class="text-center mb-4">
+      <img src="logo.png" alt="Melodia Event Management" class="img-fluid" style="max-height:72px;">
+    </div>
+
+    <hr class="footer-hr mb-4">
+
+    <!-- 3 columns -->
+    <div class="row gy-4">
+      <!-- Quick Links -->
+      <div class="col-12 col-md-4 footer-col">
+        <div class="footer-title mb-3">Quick Links</div>
+        <ul class="list-unstyled mb-0 d-grid gap-2">
+          <li><a class="footer-link" href="/">Home</a></li>
+          <li><a class="footer-link" href="about-us.html">About</a></li>
+          <li><a class="footer-link" href="works.html">Works</a></li>
+          <li><a class="footer-link" href="gallery.html">Gallery</a></li>
+          <li><a class="footer-link" href="contact-us.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="col-12 col-md-4 footer-col">
+        <div class="footer-title mb-3">Services</div>
+        <ul class="list-unstyled mb-0 d-grid gap-2">
+          <li><a class="footer-link" href="wedding-packeages.html">Weddding Packages</a></li>
+          <li><a class="footer-link" href="reception.html">Reception Packages</a></li>
+          <li><a class="footer-link" href="birthday-packages.html">Birthday Packages</a></li>
+          <li><a class="footer-link" href="baptisim.html">Baptisim Packages</a></li>
+          <li><a class="footer-link" href="photography.html">Photograhy</a></li>
+          <li><a class="footer-link" href="catering.html">Catering Services</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info / Addresses -->
+      <div class="col-12 col-md-4 footer-col">
+        <div class="footer-title mb-3">Contact Info</div>
+        <div class="d-grid gap-3 small">
+          <div class="d-flex">
+            <i class="bi bi-geo-alt me-2 mt-1"></i>
+             <div> Kochi, Kerala 682037</div>
+          </div>
+          <!-- <div class="d-flex">
+            <i class="bi bi-geo-alt me-2 mt-1"></i>
+            <div>Flamon Complex, Main Rd, Kuriachira, Thrissur, Kerala 680006</div>
+          </div>
+          <div class="d-flex">
+            <i class="bi bi-geo-alt me-2 mt-1"></i>
+            <div>Door No: VP 22/152ABC, Vazhakkad Panchayath, Oorkadavu PO, Kozhikode, Kerala 673640</div>
+          </div> -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom contact bar -->
+    <div class="contact-bar mt-4 pt-3">
+      <div class="row g-3 align-items-center">
+        <div class="col-12 col-md">
+          <a href="tel:+918590010011" class="contact-item me-4 d-inline-flex align-items-center gap-2">
+            <i class="bi bi-telephone"></i> +91 9037032791
+          </a>
+        </div>
+        <div class="col-12 col-md text-md-end">
+          <a href="mailto:melodiaeventmanagement@gmail.com" class="contact-item d-inline-flex align-items-center gap-2">
+            <i class="bi bi-envelope"></i> Aconiteevents2341@gmail.com
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/owl.carousel@2.3.4/dist/owl.carousel.min.js"></script>
+<script>
+ (function () {
+    const offcanvas = document.getElementById('mainMenu');
+    const svcToggle = document.getElementById('mobileServicesToggle');
+    const svcCollapse = document.getElementById('mServices');
+
+    if (!offcanvas || !svcToggle || !svcCollapse) return;
+
+    // Smoothly toggle the SERVICES collapse without letting the offcanvas close
+    svcToggle.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      const inst = bootstrap.Collapse.getOrCreateInstance(svcCollapse, { toggle: false });
+      inst.toggle();
+    });
+
+    // Some themes auto-close offcanvas on any inner click.
+    // Block closing when the click originated from the toggle or inside the SERVICES area.
+    offcanvas.addEventListener('hide.bs.offcanvas', function (e) {
+      // If SERVICES is open or mid-animation and the last interaction was inside it, keep menu open
+      const active = document.activeElement;
+      const interactedInsideServices =
+        active && (active.closest('#mServices') || active.closest('#mobileServicesToggle'));
+      const servicesOpen = svcCollapse.classList.contains('show') ||
+                           svcCollapse.classList.contains('collapsing');
+
+      if (interactedInsideServices || servicesOpen) {
+        e.preventDefault(); // keep the offcanvas open
+      }
+    });
+
+    // Also stop event bubbling from clicks inside the SERVICES block
+    offcanvas.addEventListener('click', function (e) {
+      if (e.target.closest('#mobileServicesToggle') || e.target.closest('#mServices')) {
+        e.stopPropagation();
+      }
+    });
+  })();
+
+
+
+
+    $(function(){
+  $('.hero-owl').owlCarousel({
+    items: 1,                // 1 slide at a time
+    loop: true,
+    margin: 0,
+    dots: true,
+    nav: false,
+    autoplay: true,
+    autoplayTimeout: 6500,   // slow
+    autoplayHoverPause: true,
+    smartSpeed: 900,         // smooth
+    animateOut: 'fadeOut',   // gentle cross-fade
+    touchDrag: true,
+    mouseDrag: true
+  });
+});
+
+
+
+ $(function () {
+    $('.testimonial-owl').owlCarousel({
+      items: 1,                 // one slide everywhere
+      margin: 24,
+      loop: true,
+      autoplay: true,
+      autoplayTimeout: 6500,
+      autoplaySpeed: 800,
+      smartSpeed: 800,
+      dots: true,
+      nav: false,
+      responsive: {
+        0:   { margin: 16 },    // slightly tighter on phones
+        992: { margin: 24 }
+      }
+    });
+  });
+
+
+
+    $(function () {
+    const $owl = $('.gallery-owl');
+
+    $owl.owlCarousel({
+      loop: false,
+      margin: 24,
+      dots: false,
+      nav: false,               // external arrows below
+      smartSpeed: 500,
+      responsive: {
+        0:   { items: 2, margin: 12 },
+        576: { items: 2, margin: 16 },
+        768: { items: 3, margin: 20 },
+        1200:{ items: 4, margin: 24 }
+      }
+    });
+
+    // external arrow buttons
+    $('.gal-prev').on('click', () => $owl.trigger('prev.owl.carousel'));
+    $('.gal-next').on('click', () => $owl.trigger('next.owl.carousel'));
+
+    // Fancybox (defaults are great; you can customize if needed)
+    Fancybox.bind('[data-fancybox="wedding-gallery"]', {
+      Thumbs: { autoStart: true }
+    });
+  });
+
+
+
+    // Add body padding equal to navbar height (robust on resize)
+  function padBodyForNavbar(){
+    const nav = document.querySelector('.navbar');
+    if(!nav) return;
+    document.body.style.paddingTop = nav.offsetHeight + 'px';
+  }
+  window.addEventListener('load', padBodyForNavbar);
+  window.addEventListener('resize', padBodyForNavbar);
+
+  // Close the offcanvas when a link is clicked (nice UX on mobile)
+  document.querySelectorAll('#mainMenu .nav-link').forEach(a=>{
+    a.addEventListener('click', ()=> {
+      const offcanvasEl = document.getElementById('mainMenu');
+      const inst = bootstrap.Offcanvas.getInstance(offcanvasEl);
+      inst && inst.hide();
+    });
+  });
+</script>
+</body>
+</html>
